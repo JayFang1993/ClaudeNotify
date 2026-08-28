@@ -1,6 +1,6 @@
 {
-  "name": "claude-notify-local",
-  "description": "Local marketplace for personal Claude Code plugins",
+  "name": "claude-notify",
+  "description": "Marketplace for ClaudeNotify, a macOS notification plugin for Claude Code",
   "owner": {
     "name": "Jay"
   },

@@ -31,7 +31,7 @@
 **第 2 步：安装插件**
 
 ```
-/plugin install claude-notify@claude-notify-local
+/plugin install claude-notify@claude-notify
 ```
 
 **第 3 步：验证安装**
@@ -46,7 +46,7 @@
 
 ```bash
 claude plugin marketplace add JayFang1993/ClaudeNotify
-claude plugin install claude-notify@claude-notify-local
+claude plugin install claude-notify@claude-notify
 ```
 
 安装完成后，无需重启，下一次任务完成时就能听到提示音了。
@@ -73,7 +73,7 @@ macOS 自带的可用声音：
 
 ```
 /plugin uninstall claude-notify
-/plugin marketplace remove claude-notify-local
+/plugin marketplace remove claude-notify
 ```
 
 ## 工作原理
