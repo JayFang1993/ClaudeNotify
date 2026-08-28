@@ -1,0 +1,14 @@
+{
+  "name": "claude-notify-local",
+  "description": "Local marketplace for personal Claude Code plugins",
+  "owner": {
+    "name": "Jay"
+  },
+  "plugins": [
+    {
+      "name": "claude-notify",
+      "source": "./",
+      "description": "macOS sound + system notification on task completion and permission requests"
+    }
+  ]
+}

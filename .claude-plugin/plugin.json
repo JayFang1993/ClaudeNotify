@@ -1,0 +1,8 @@
+{
+  "name": "claude-notify",
+  "description": "Play a sound and send a macOS notification when Claude Code finishes a task or waits for your confirmation",
+  "version": "0.1.0",
+  "author": {
+    "name": "Jay"
+  }
+}
